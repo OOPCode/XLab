@@ -1,0 +1,24 @@
+# Vendored third-party binaries & compiled client builds
+**/bitarray/
+Cliexe/
+Cli2/
+*.exe
+*.dll
+*.pyd
+*.rar
+
+# Local runtime & scratch files
+Cli/resurslar/conf.dat
+QuickTests/
+bg.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
